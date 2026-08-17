@@ -36,12 +36,12 @@ LED indicators are used to provide an additional indication of the occupancy lev
 System Flow
           Person Enters
                 │
-               ▼
+                ▼
         ┌───────────────┐
         │   IR Sensors           │
         └───────┬──────┘
                 │
-               ▼
+                ▼
         ┌──────────────┐
         │ Arduino Uno  │
         │   ATmega328P │
